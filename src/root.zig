@@ -3,7 +3,7 @@ const fs = std.fs;
 const testing = std.testing;
 const Allocator = std.mem.Allocator;
 
-const Idx = struct {
+pub const Idx = struct {
     dtype: DataType,
     dims: []const u32,
     bytes: []const u8,
